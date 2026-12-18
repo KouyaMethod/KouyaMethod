@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18 09:52 KST",
-  "date": "2026-12-17",
-  "close": 45.1,
-  "day_change": 25.42,
+  "generated_at": "2026-12-19 08:48 KST",
+  "date": "2026-12-18",
+  "close": 45.27,
+  "day_change": 0.38,
   "cycle_start": 10000.0,
   "avg_price": 0.0,
   "holdings": 0,
@@ -15,12 +15,12 @@
   "orders": {
     "buy": [
       {
-        "price": 52.23,
+        "price": 52.42,
         "qty": 13,
         "label": "BUY1"
       },
       {
-        "price": 44.96,
+        "price": 45.13,
         "qty": 16,
         "label": "BUY2"
       }
